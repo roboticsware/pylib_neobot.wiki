@@ -56,12 +56,30 @@ wait(1000)
 
 + param1 - direction: 'forward', 'backward', 'left', 'right', 'stop'
 
-> example
+> example 1
 <pre><code>
 # Move forth and back during 1s and stop
 n.motor_move('forward')
 wait(500)
 n.motor_move('backward')
 wait(500)
-n.motor_move('stop')</code></pre>
+n.motor_move('stop')
+</code></pre>
 
+> example 2
+<pre><code>
+# case5) Moving cotrol by direction keys on the keyboard
+while True:
+  key = Keyboard.read()
+
+  if key == Keyboard.UP:
+    n.motor_move('forward')
+  elif key == Keyboard.DOWN:
+    n.motor_move('backward')
+  elif key == Keyboard.LEFT:
+    n.motor_move('left')
+  elif key == Keyboard.RIGHT:
+    n.motor_move('right')
+  elif key == ' ':
+    n.motor_move('stop')
+</code></pre>
