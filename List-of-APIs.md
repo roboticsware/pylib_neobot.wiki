@@ -3,7 +3,7 @@
 
 <pre><code>
 # Create an instance of a Neosoco object
-from neobot import *
+from neopia import *
 
 n =  Neosoco()
 </code></pre>
