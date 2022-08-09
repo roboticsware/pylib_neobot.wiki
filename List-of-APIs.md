@@ -68,7 +68,7 @@ n.motor_move('stop')
 
 > example 2
 <pre><code>
-# case5) Moving cotrol by direction keys on the keyboard
+# Moving cotrol by direction keys on the keyboard
 while True:
   key = Keyboard.read()
 
