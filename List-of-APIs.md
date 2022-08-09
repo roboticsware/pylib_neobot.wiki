@@ -1,16 +1,4 @@
-##  Turn on LED 
-`led_on('out1', '100')`
-
-+ param1 - port: 'out1' ~ 'out3', 'all'
-+ param2 - percentage of brightness: '0', '10' ~ '100'
-
-> example
-<pre><code>
-# Turn on LED during 1s
-n.led_on("out1",'100')
-wait(1000)
-</code></pre>
-
+# General
 ##  Get value of input port 
 `get_value('in1')`
 
@@ -25,3 +13,31 @@ while True:
   else:
     n.led_on('out1', '0')
 </code></pre>
+
+##  Set value to output port 
+`set_value('out1', 255)`
+
++ param1 - port: 'out1' ~ 'out3', 'all'
++ param2 - value to set: 0 ~ 255
+
+> example
+<pre><code>
+# Turn on LED with 100% brightness during 1s
+n.led_on("out1",255)
+wait(1000)
+</code></pre>
+
+# LED
+##  Turn on LED with 100% brightness during 1s
+`led_on('out1', '100')`
+
++ param1 - port: 'out1' ~ 'out3', 'all'
++ param2 - percentage of brightness: '0', '10' ~ '100'
+
+> example
+<pre><code>
+# Turn on LED with 100% brightness during 1s
+n.led_on("out1",'100')
+wait(1000)
+</code></pre>
+
