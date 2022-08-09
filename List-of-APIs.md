@@ -1,5 +1,14 @@
 # General
-##  Get value of input port 
+## Create an instance of a Neosoco object 
+
+<pre><code>
+# Create an instance of a Neosoco object
+from neobot import *
+
+n =  Neosoco()
+</code></pre>
+
+##  Get a value of input port 
 `get_value('in1')`
 
 + param1 - port: 'in1' ~ 'in3', 'remo', 'bat'
@@ -14,7 +23,7 @@ while True:
     n.led_on('out1', '0')
 </code></pre>
 
-##  Set value to output port 
+##  Set a value to output port 
 `set_value('out1', 255)`
 
 + param1 - port: 'out1' ~ 'out3', 'all'
