@@ -37,7 +37,7 @@ wait(1000)
 </code></pre>
 
 # LED
-##  Turn on LED with 100% brightness during 1s
+##  Turn on LED with brightness
 `led_on('out1', '100')`
 
 + param1 - port: 'out1' ~ 'out3', 'all'
@@ -49,4 +49,19 @@ wait(1000)
 n.led_on("out1",'100')
 wait(1000)
 </code></pre>
+
+# Motor
+##  Move forward by DC motor
+`motor_move('forward')`
+
++ param1 - direction: 'forward', 'backward', 'left', 'right', 'stop'
+
+> example
+<pre><code>
+# Move forth and back during 1s and stop
+n.motor_move('forward')
+wait(500)
+n.motor_move('backward')
+wait(500)
+n.motor_move('stop')</code></pre>
 
