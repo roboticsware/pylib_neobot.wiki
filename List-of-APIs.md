@@ -56,7 +56,7 @@ wait(1000)
 
 > example
 <pre><code>
-# Turn on LED when the distance is under 10cm
+# Turn off LED when the distance is over 10cm
 while True:
   if n.get_value('in1') < 10:
     n.led_on('out1', '100')
