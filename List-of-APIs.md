@@ -58,10 +58,10 @@ wait(1000)
 <pre><code>
 # Turn off LED when the distance is over 10cm
 while True:
-  if n.get_value('in1') < 10:
-    n.led_on('out1', '100')
-  else:
+  if n.get_value('in1') > 10:
     n.led_off('out1')
+  else:
+    n.led_on('out1', '100')
 </code></pre>
 
 # DC Motor
