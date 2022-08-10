@@ -118,3 +118,15 @@ n.buzzer('4', 'c#', '8')
 n.buzzer('5', n.NOTE_NAME_D_FLAT, '16')
 n.buzzer('5', 'db', '16')
 </code></pre>
+
+## Play a sound by value from input port
+`buzzer_by_port('in1')`
+
++ param - port:  'in1' ~ 'in3'
+
+> example
+<pre><code>
+# Play a sound by value from input port
+while True:
+  n.buzzer_by_port('in1')
+</code></pre>
