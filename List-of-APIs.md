@@ -50,6 +50,7 @@ n.led_on('out1','100')
 wait(1000)
 </code></pre>
 
+
 # DC Motor
 ##  Move forward by motor
 `motor_move('forward')`
