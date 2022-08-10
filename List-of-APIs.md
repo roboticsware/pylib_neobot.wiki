@@ -20,7 +20,7 @@ while True:
   if n.get_value('in1') < 10:
     n.led_on('out1','100')
   else:
-    n.led_on('out1', '0')
+    n.led_off('out1')
 </code></pre>
 
 ##  Set a value to output port 
