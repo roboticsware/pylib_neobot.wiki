@@ -49,7 +49,20 @@ wait(1000)
 n.led_on('out1','100')
 wait(1000)
 </code></pre>
+##  Turn off LED
+`led_off('out1')`
 
++ param - port:  'out1' ~ 'out3', 'all'
+
+> example
+<pre><code>
+# Turn on LED when the distance is under 10cm
+while True:
+  if n.get_value('in1') < 10:
+    n.led_on('out1', '100')
+  else:
+    n.led_off('out1')
+</code></pre>
 
 # DC Motor
 ##  Move forward by motor
