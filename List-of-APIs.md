@@ -96,7 +96,7 @@ n.motor_move('stop')
 
 > example 2
 <pre><code>
-# Moving cotrol by direction keys on the keyboard
+# Moving control by direction keys on the keyboard
 while True:
   key = Keyboard.read()
 
@@ -110,6 +110,23 @@ while True:
     n.motor_move('right')
   elif key == ' ':
     n.motor_move('stop')
+</code></pre>
+
+##  Move forward with speed of 100% by both motors
+`motor_rotate('both', 'forward', '100')`
+
++ param1 - motor: 'both', 'left', 'right'
++ param2 - direction: 'forward', 'backward', 'left', 'right', 'stop'
++ param3 - speed percentage or input port: '0', '10' ~ '100', 'in1' ~ 'in3'
+
+> example
+<pre><code>
+# Move forth and back with speed 30% during 1s and stop
+n.motor_rotate('both', 'forward', '30')
+wait(500)
+n.motor_rotate('both', 'backward', '30')
+wait(500)
+n.motor_move('stop')
 </code></pre>
 
 # Buzzer
