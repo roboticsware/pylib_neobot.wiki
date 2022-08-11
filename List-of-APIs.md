@@ -36,6 +36,20 @@ n.set_value("out1", 255)
 wait(1000)
 </code></pre>
 
+## Convert a range of values from input port to another
+`convert_scale('in1', 0, 255, 0, 100)`
+
++ param1 - port: 'in1' ~ 'in3'
++ param2, param3 - min and max value of original scale: 0 ~ 255
++ param3, param4 - min and max value of scale to be converted
+
+> example
+<pre><code>
+# Color LED on with variable color by input port
+r = g = b = n.convert_scale('in1', 0, 255, 85, 170) # Limit to middle brightness
+color_led_on('out1', r, g, b)
+</code></pre>
+
 # LED
 ##  Turn on LED with brightness
 `led_on('out1', '100')`
