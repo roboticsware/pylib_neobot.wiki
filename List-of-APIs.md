@@ -112,7 +112,7 @@ while True:
     n.motor_move('stop')
 </code></pre>
 
-##  Move forward with speed of 100% by both motors
+##  Move forward with speed 100% by both motors
 `motor_rotate('both', 'forward', '100')`
 
 + param1 - motor: 'both', 'left', 'right'
