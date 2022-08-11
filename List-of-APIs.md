@@ -8,7 +8,7 @@ from neopia import *
 n =  Neosoco()
 </code></pre>
 
-##  Get a value of input port 
+##  Get a value from input port 
 `get_value('in1')`
 
 + param1 - port: 'in1' ~ 'in3', 'remo', 'bat'
