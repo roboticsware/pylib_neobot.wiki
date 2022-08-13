@@ -163,7 +163,7 @@ while True:
 </code></pre>
 
 # Angle
-##  Get a degree of an Angle sensor
+##  Get a degree of an angle sensor
 `get_angle('in1')`
 
 + param1 - port: 'in1' ~ 'in3'
