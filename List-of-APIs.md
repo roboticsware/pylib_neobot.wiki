@@ -172,7 +172,7 @@ while True:
 <pre><code>
 # Turn on LED when a degree of the angle sensor is under 90 degrees
 while True:
-  if n.angle_value('in1') < 90:
+  if n.get_angle('in1') < 90:
     n.led_on('out1','100')
   else:
     n.led_off('out1')
