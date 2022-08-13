@@ -177,3 +177,24 @@ while True:
   else:
     n.led_off('out1')
 </code></pre>
+
+# Servo Motor
+##  Rotate servo motor forward with speed 100%
+`servo_motor_rotate('out1', 'forward', '100')`
+
++ param1 - output port: 'out1', 'out2', 'out3'
++ param2 - direction: 'forward', 'backward'
++ param3 - speed percentage or input port: '0', '10' ~ '100', 'in1' ~ 'in3'
+
+> example
+<pre><code>
+# Rotate servo motor forth and back with speed 50% during 5s and stop
+n.servo_motor_rotate('out2', 'forward', '50')
+wait(2000)
+n.servo_motor_rotate('out2', 'forward', '0')
+wait(1000)
+n.servo_motor_rotate('out2', 'backward', '50')
+wait(2000)
+n.servo_motor_rotate('out2', 'forward', '0')
+wait(1000)
+</code></pre>
