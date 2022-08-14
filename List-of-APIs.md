@@ -112,7 +112,7 @@ while True:
     n.motor_move('stop')
 </code></pre>
 
-##  Move forward with speed 100% by both motors
+##  Rotate DC motor by a count of motor, direction and speed
 `motor_rotate('both', 'forward', '100')`
 
 + param1 - motor: 'both', 'left', 'right'
@@ -179,7 +179,7 @@ while True:
 </code></pre>
 
 # Servo Motor
-##  Rotate servo motor forward with speed 100%
+##  Rotate servo motor by direction and speed
 `servo_motor_rotate('out1', 'forward', '100')`
 
 + param1 - output port: 'out1', 'out2', 'out3'
