@@ -198,3 +198,24 @@ wait(2000)
 n.servo_motor_rotate('out2', 'forward', '0')
 wait(1000)
 </code></pre>
+
+##  Make 0 degree where servo motor is currently
+`servo_motor_reset('out1')`
+
++ param - output port: 'out1', 'out2', 'out3'
+
+##  Rotate servo motor by direction, speed and degree of angle
+`servo_motor_rotate('out1', 'forward', '100', '90')`
+
++ param1 - output port: 'out1', 'out2', 'out3'
++ param2 - direction: 'forward', 'backward'
++ param3 - speed percentage or input port: '0', '10' ~ '100', 'in1' ~ 'in3'
++ param4 - degree of angle: '0', '5' ~ '180', 'in1' ~ 'in3'
+
+> example
+<pre><code>
+# Rotate servo motor forward by 120 degrees at 50% speed within 3 seconds from its current position
+n.servo_motor_reset_degree('out1')
+n.servo_motor_rotate_by_degree('out1', 'forward', '50', '120')
+wait(3000)
+</code></pre>
