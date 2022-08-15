@@ -180,7 +180,7 @@ while True:
 
 # Servo Motor
 ##  Rotate servo motor by direction and speed
-`servo_motor_rotate('out1', 'forward', '100')`
+`servo_rotate('out1', 'forward', '100')`
 
 + param1 - output port: 'out1', 'out2', 'out3'
 + param2 - direction: 'forward', 'backward'
@@ -189,23 +189,23 @@ while True:
 > example
 <pre><code>
 # Rotate servo motor forth and back with speed 50% during 5s and stop
-n.servo_motor_rotate('out2', 'forward', '50')
+n.servo_rotate('out2', 'forward', '50')
 wait(2000)
-n.servo_motor_rotate('out2', 'forward', '0')
+n.servo_rotate('out2', 'forward', '0')
 wait(1000)
-n.servo_motor_rotate('out2', 'backward', '50')
+n.servo_rotate('out2', 'backward', '50')
 wait(2000)
-n.servo_motor_rotate('out2', 'forward', '0')
+n.servo_rotate('out2', 'forward', '0')
 wait(1000)
 </code></pre>
 
 ##  Make 0 degree where servo motor is currently
-`servo_motor_reset('out1')`
+`servo_reset('out1')`
 
 + param - output port: 'out1', 'out2', 'out3'
 
 ##  Rotate servo motor by direction, speed and degree of angle
-`servo_motor_rotate('out1', 'forward', '100', '90')`
+`servo_rotate('out1', 'forward', '100', '90')`
 
 + param1 - output port: 'out1', 'out2', 'out3'
 + param2 - direction: 'forward', 'backward'
@@ -215,7 +215,7 @@ wait(1000)
 > example
 <pre><code>
 # Rotate servo motor forward by 120 degrees at 50% speed within 3 seconds from its current position
-n.servo_motor_reset_degree('out1')
-n.servo_motor_rotate_by_degree('out1', 'forward', '50', '120')
+n.servo_reset_degree('out1')
+n.servo_rotate_by_degree('out1', 'forward', '50', '120')
 wait(3000)
 </code></pre>
