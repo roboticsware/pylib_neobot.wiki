@@ -219,3 +219,17 @@ n.servo_reset_degree('out1')
 n.servo_rotate_by_degree('out1', 'forward', '50', '120')
 wait(3000)
 </code></pre>
+
+# Remote controller
+##  Check if the button of remote controller is pressed
+`remote_button('1')`
+
++ param - button of RC: '1', '2', '3', 'up', 'left', 'right', 'down'
+<pre><code>
+# When the 1 button of remote controller is pressed, turn on the LED on 1 output port
+while True:
+  if n.remote_button('up'):
+    n.led_on() # By default value
+  else:
+    n.led_off()
+</pre></code>
