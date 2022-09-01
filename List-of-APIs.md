@@ -50,6 +50,24 @@ r = g = b = n.convert_scale('in1', 0, 255, 85, 170) # Limit to middle brightness
 color_led_on('out1', r, g, b)
 </code></pre>
 
+## Using color checking sensor
+`color_check('in1', 'white')`
+
++ param1 - port: 'in1' ~ 'in3'
++ param2 - color to find: 'white', 'red', 'yellow', 'green', 'blue'
+
+> example
+<pre><code>
+# Turn on LED when sensor detects green color
+while True:
+    print(n.get_value('in1'))
+    wait(500)
+    if n.check_color('in1', 'Green'): # Сapital letters can be used to indicate colors
+        n.led_on('out1', '100')
+    else:
+        n.led_off('out1')
+<code><pre>
+
 # LED
 ##  Turn on LED with brightness
 `led_on('out1', '100')`
