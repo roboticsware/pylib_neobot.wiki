@@ -264,3 +264,19 @@ while True:
   else:
     n.led_off()
 </pre></code>
+
+# Color LED
+##  Turn on Color LED with color
+`color_led_on('out1', 255, 0, 0)`
+
++ param1 - port: 'out1' ~ 'out3', 'all'
++ param2 - Red: 0 ~ 255
++ param3 - Green: 0 ~ 255
++ param4 - Blue: 0 ~ 255
+
+> example
+<pre><code>
+# Turn on color LED with red color during 3s
+n.color_led_on('out1', 255, 0, 0)
+wait(3000)
+</code></pre>
