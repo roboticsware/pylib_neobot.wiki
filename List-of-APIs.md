@@ -66,7 +66,7 @@ while True:
         n.led_on('out1', '100')
     else:
         n.led_off('out1')
-<code><pre>
+</code></pre>
 
 # LED
 ##  Turn on LED with brightness
