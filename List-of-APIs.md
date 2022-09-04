@@ -81,7 +81,7 @@ while True:
 n.led_on('out1','100')
 wait(1000)
 </code></pre>
-##  Control LED's brightness with sensor
+##  Control LED's brightness by value from input port
 `led_by_port('in1', 'out1')`
 
 + param1 - port: 'in1' ~ 'in3'
@@ -89,7 +89,7 @@ wait(1000)
 
 > example
 <pre><code>
-# Control LED's brightness by value from input port
+# Control LED's brightness with range sensor
 while True:
     n.led_by_port('in1', 'out1')
 </code></pre>
