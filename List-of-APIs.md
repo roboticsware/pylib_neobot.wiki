@@ -109,6 +109,22 @@ while True:
   wait(1000)
 </code></pre>
 
+# Color LED
+##  Turn on color LED with color
+`color_led_on('out1', 255, 0, 0)`
+
++ param1 - port: 'out1' ~ 'out3', 'all'
++ param2 - Red: 0 ~ 255
++ param3 - Green: 0 ~ 255
++ param4 - Blue: 0 ~ 255
+
+> example
+<pre><code>
+# Turn on color LED with red color during 3s
+n.color_led_on('out1', 255, 0, 0)
+wait(3000)
+</code></pre>
+
 # DC Motor
 ##  Move forward by motor
 `motor_move('forward')`
@@ -160,8 +176,8 @@ wait(500)
 n.motor_move('stop')
 </code></pre>
 
-## Stop Motor
-`motor_stop('right')
+## Stop motor
+`motor_stop('right')`
 
 +param - position of motor: 'both', 'left', 'right'
 
@@ -208,8 +224,8 @@ while True:
   n.buzzer_by_port('in1')
 </code></pre>
 
-## Stop Buzzer
-buzzer_stop()
+## Stop buzzer
+`buzzer_stop()`
 
 > example
 <pre><code>
@@ -263,6 +279,11 @@ wait(1000)
 
 + param - output port: 'out1' ~ 'out3', 'all'
 
+> example
+<pre><code>
+# Refer to the example of server_rotate function
+</code></pre>
+
 ##  Rotate servo motor by direction, speed and degree of angle
 `servo_rotate('out1', 'forward', '100', '90')`
 
@@ -280,7 +301,7 @@ wait(3000)
 </code></pre>
 
 ## Stop servo motor
-servo_stop('out1')
+`servo_stop('out1')`
 
 + param - output port: 'out1' ~ 'out3', 'all'
 
@@ -302,6 +323,8 @@ while True:
 `remote_button('1')`
 
 + param - button of RC: '1', '2', '3', 'up', 'left', 'right', 'down'
+
+> example
 <pre><code>
 # When the 1 button of remote controller is pressed, turn on the LED on 1 output port
 while True:
@@ -310,19 +333,3 @@ while True:
   else:
     n.led_off()
 </pre></code>
-
-# Color LED
-##  Turn on Color LED with color
-`color_led_on('out1', 255, 0, 0)`
-
-+ param1 - port: 'out1' ~ 'out3', 'all'
-+ param2 - Red: 0 ~ 255
-+ param3 - Green: 0 ~ 255
-+ param4 - Blue: 0 ~ 255
-
-> example
-<pre><code>
-# Turn on color LED with red color during 3s
-n.color_led_on('out1', 255, 0, 0)
-wait(3000)
-</code></pre>
