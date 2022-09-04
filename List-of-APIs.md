@@ -160,7 +160,7 @@ wait(500)
 n.motor_move('stop')
 </code></pre>
 
-##  Motor stopping function
+##  Motor stopping 
 `motor_stop('right')
 
 +param - motor: 'both', 'left', 'right'
@@ -196,7 +196,7 @@ n.buzzer('5', n.NOTE_NAME_D_FLAT, '16')
 n.buzzer('5', 'db', '16')
 </code></pre>
 
-## Play a sound by value from input port
+##  Play a sound by value from input port
 `buzzer_by_port('in1')`
 
 + param - port:  'in1' ~ 'in3'
@@ -206,6 +206,19 @@ n.buzzer('5', 'db', '16')
 # Play a sound by value from input port
 while True:
   n.buzzer_by_port('in1')
+</code></pre>
+
+##  Buzzer stopping
+`buzzer_stop()
+
+> example
+<pre><code>
+# Turn off buzzer when the distance is under 10cm
+while True:
+  if n.get_value('in1') < 10:
+    n.buzzer_stop()
+  else:
+    n.buzzer('2', 'c', '4')
 </code></pre>
 
 # Angle
@@ -265,6 +278,24 @@ n.servo_reset_degree('out1')
 n.servo_rotate_by_degree('out1', 'forward', '50', '120')
 wait(3000)
 </code></pre>
+
+## Servo motor stopping
+`servo_stop('out1')
+
++ param - output port: 'out1', 'out2', 'out3'
+
+> example
+<pre><code>
+# Turn off servo motor when the distance is under 10cm
+while True:
+  if n.get_value('in1') < 10:
+    n.servo_stop('out1')
+  else:
+    n.servo_rotate('out2', 'forward', '50')
+    wait(2000)
+    n.servo_rotate('out2', 'backward', '50')
+    wait(2000)
+</pre></code>
 
 # Remote controller
 ##  Check if the button of remote controller is pressed
