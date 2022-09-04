@@ -89,7 +89,7 @@ wait(1000)
 
 > example
 <pre><code>
-# Control LED's brightness using range sensor
+# Control LED's brightness by inport
 while True:
     n.led_by_port('in1', 'out1')
 </code></pre>
