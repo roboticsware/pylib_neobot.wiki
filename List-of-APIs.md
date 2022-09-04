@@ -160,6 +160,21 @@ wait(500)
 n.motor_move('stop')
 </code></pre>
 
+##  Motor stopping function
+`motor_stop('right')
+
++param - motor: 'both', 'left', 'right'
+
+> example
+<pre><code>
+# Move forth and back with speed 30% during 1s and stop
+n.motor_rotate('both', 'forward', '30')
+wait(500)
+n.motor_rotate('both', 'backward', '30')
+wait(500)
+n.motor_stop('both')
+</code></pre>
+
 # Buzzer
 ##  Play a sound by pitch, note with sharp and flat, and a length of note
 `buzzer('3', 'c', '8')`
