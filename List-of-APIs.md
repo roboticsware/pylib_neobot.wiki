@@ -50,11 +50,11 @@ r = g = b = n.convert_scale('in1', 0, 255, 85, 170) # Limit to middle brightness
 color_led_on('out1', r, g, b)
 </code></pre>
 
-## Using color checking sensor
+## Detect color from input port
 `color_check('in1', 'white')`
 
 + param1 - port: 'in1' ~ 'in3'
-+ param2 - color to find: 'white', 'red', 'yellow', 'green', 'blue'
++ param2 - color to find: 'white', 'red', 'yellow', 'green', 'blue' or COLOR_NAME_WHITE, COLOR_NAME_RED, COLOR_NAME_YELLOW, COLOR_NAME_GREEN, COLOR_NAME_BLUE
 
 > example
 <pre><code>
@@ -89,7 +89,7 @@ wait(1000)
 
 > example
 <pre><code>
-# Control LED's brightness with range sensor
+# Control LED's brightness with a sensor
 while True:
     n.led_by_port('in1', 'out1')
 </code></pre>
@@ -160,10 +160,10 @@ wait(500)
 n.motor_move('stop')
 </code></pre>
 
-##  Motor stopping 
+## Stop Motor
 `motor_stop('right')
 
-+param - motor: 'both', 'left', 'right'
++param - position of motor: 'both', 'left', 'right'
 
 > example
 <pre><code>
@@ -208,12 +208,12 @@ while True:
   n.buzzer_by_port('in1')
 </code></pre>
 
-##  Buzzer stopping
-`buzzer_stop()
+## Stop Buzzer
+buzzer_stop()
 
 > example
 <pre><code>
-# Turn off buzzer when the distance is under 10cm
+# Stop buzzer when the distance by the sensor is under 10cm
 while True:
   if n.get_value('in1') < 10:
     n.buzzer_stop()
@@ -261,7 +261,7 @@ wait(1000)
 ##  Make 0 degree where servo motor is currently
 `servo_reset('out1')`
 
-+ param - output port: 'out1', 'out2', 'out3'
++ param - output port: 'out1' ~ 'out3', 'all'
 
 ##  Rotate servo motor by direction, speed and degree of angle
 `servo_rotate('out1', 'forward', '100', '90')`
@@ -279,14 +279,14 @@ n.servo_rotate_by_degree('out1', 'forward', '50', '120')
 wait(3000)
 </code></pre>
 
-## Servo motor stopping
-`servo_stop('out1')
+## Stop servo motor
+servo_stop('out1')
 
-+ param - output port: 'out1', 'out2', 'out3'
++ param - output port: 'out1' ~ 'out3', 'all'
 
 > example
 <pre><code>
-# Turn off servo motor when the distance is under 10cm
+# Stop servo motor when the distance by the sensor is under 10cm
 while True:
   if n.get_value('in1') < 10:
     n.servo_stop('out1')
