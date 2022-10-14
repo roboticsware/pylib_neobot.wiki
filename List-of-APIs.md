@@ -173,7 +173,7 @@ n.motor_rotate('both', 'forward', '30')
 wait(500)
 n.motor_rotate('both', 'backward', '30')
 wait(500)
-n.motor_move('stop')
+n.motor_stop('both')
 </code></pre>
 
 ## Stop motor
