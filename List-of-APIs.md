@@ -285,7 +285,7 @@ wait(1000)
 </code></pre>
 
 ##  Rotate servo motor by direction, speed and degree of angle
-`servo_rotate('out1', 'forward', '100', '90')`
+`servo_rotate_by_degree('out1', 'forward', '100', '90')`
 
 + param1 - output port: 'out1', 'out2', 'out3'
 + param2 - direction: 'forward', 'backward'
