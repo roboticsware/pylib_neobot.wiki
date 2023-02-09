@@ -275,13 +275,13 @@ wait(1000)
 </code></pre>
 
 ##  Make 0 degree where servo motor is currently
-`servo_reset('out1')`
+`servo_reset_degree('out1')`
 
 + param - output port: 'out1' ~ 'out3', 'all'
 
 > example
 <pre><code>
-# Refer to the example of server_rotate function
+# Refer to the example of server_rotate_by_degree function
 </code></pre>
 
 ##  Rotate servo motor by direction, speed and degree of angle
