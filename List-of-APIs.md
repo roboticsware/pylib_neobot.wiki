@@ -54,7 +54,7 @@ color_led_on('out1', r, g, b)
 `color_check('in1', 'white')`
 
 + param1 - port: 'in1' ~ 'in3'
-+ param2 - color to find: 'white', 'red', 'yellow', 'green', 'blue' or COLOR_NAME_WHITE, COLOR_NAME_RED, COLOR_NAME_YELLOW, COLOR_NAME_GREEN, COLOR_NAME_BLUE
++ param2 - color to find: 'white or COLOR_NAME_WHITE', 'red or COLOR_NAME_RED', 'yellow or COLOR_NAME_YELLOW', 'green or COLOR_NAME_GREEN', 'blue or COLOR_NAME_BLUE'
 
 > example
 <pre><code>
@@ -173,13 +173,12 @@ n.motor_rotate('both', 'forward', '30')
 wait(500)
 n.motor_rotate('both', 'backward', '30')
 wait(500)
-n.motor_stop('both')
 </code></pre>
 
 ## Stop motor
 `motor_stop('right')`
 
-+param - position of motor: 'both', 'left', 'right'
++ param - position of motor: 'both', 'left', 'right'
 
 > example
 <pre><code>
@@ -188,7 +187,6 @@ n.motor_rotate('both', 'forward', '30')
 wait(500)
 n.motor_rotate('both', 'backward', '30')
 wait(500)
-n.motor_stop('both')
 </code></pre>
 
 # Buzzer
@@ -196,7 +194,7 @@ n.motor_stop('both')
 `buzzer('3', 'c', '8')`
 
 + param1 - pitch: '1' ~ '6' 
-+ param2 - note: 'c' (NOTE_NAME_C) 'c#' (NOTE_NAME_C_SHARP), 'db' (NOTE_NAME_D_FLAT), 'd' ~ 'b'
++ param2 - note: 'c or NOTE_NAME_C', 'c# or NOTE_NAME_C_SHARP', 'db or NOTE_NAME_D_FLAT', 'd' ~ 'b'
 + param3 - length of note: '2', '4', '8', '16' 
 
 > example
