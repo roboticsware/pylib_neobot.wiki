@@ -155,7 +155,7 @@ while True:
     n.motor_move('left')
   elif key == Keyboard.RIGHT:
     n.motor_move('right')
-  elif key == ' ':
+  elif key == Keyboard.SPACE:
     n.motor_move('stop')
 </code></pre>
 
