@@ -144,11 +144,9 @@ n.motor_move('stop')
 > example 2
 <pre><code>
 # Moving control by direction keys on the keyboard
-while True:
-  key = Keyboard.read()
-
+def on_press(key): 
   if key == Keyboard.UP:
-    n.motor_move('forward')
+    n.motor_move('forward')  
   elif key == Keyboard.DOWN:
     n.motor_move('backward')
   elif key == Keyboard.LEFT:
@@ -157,6 +155,10 @@ while True:
     n.motor_move('right')
   elif key == Keyboard.SPACE:
     n.motor_move('stop')
+  elif key == Keyboard.ESC:
+    return False
+
+Keyboard.read(on_press)
 </code></pre>
 
 ##  Rotate DC motor by a count of motor, direction and speed
