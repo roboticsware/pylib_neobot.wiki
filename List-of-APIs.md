@@ -161,6 +161,26 @@ def on_press(key):
 Keyboard.read(on_press)
 </code></pre>
 
+> example 3
+<pre><code>
+# Moving control by regular keys (0-9, a-z) on the keyboard
+def on_press(key): 
+  if Keyboard.key_to_str(key) == 'w':
+    n.motor_move('forward')  
+  elif Keyboard.key_to_str(key) == 's':
+    n.motor_move('backward')
+  elif Keyboard.key_to_str(key) == 'a':
+    n.motor_move('left')
+  elif Keyboard.key_to_str(key) == 'd':
+    n.motor_move('right')
+  elif Keyboard.key_to_str(key) == 'b':
+    n.motor_move('stop')
+  elif key == Keyboard.ESC:
+    return False
+
+Keyboard.read(on_press)
+</code></pre>
+
 ##  Rotate DC motor by a count of motor, direction and speed
 `motor_rotate('both', 'forward', '100')`
 
