@@ -162,6 +162,8 @@ Keyboard.read(on_press)
 </code></pre>
 
 > example 3
+> Keep in mind that you may be asked to grant your IDE access to read keyboard input.
+
 <pre><code>
 # Moving control by regular keys (0-9, a-z) on the keyboard
 def on_press(key): 
