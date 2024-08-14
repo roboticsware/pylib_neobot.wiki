@@ -142,6 +142,7 @@ n.motor_move('stop')
 </code></pre>
 
 > example 2
+> (Refer to more details of keyboard monitoring from this [link](https://pynput.readthedocs.io/en/latest/keyboard.html#monitoring-the-keyboard))
 <pre><code>
 # Moving control by direction keys on the keyboard
 def on_press(key): 
