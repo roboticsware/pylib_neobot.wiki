@@ -1,7 +1,6 @@
 ## Create an instance of a Neosoco object 
 
 <pre><code>
-# Create an instance of a Neosoco object
 from neopia import *
 
 n = Neosoco()
