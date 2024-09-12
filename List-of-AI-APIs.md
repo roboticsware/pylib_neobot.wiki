@@ -81,8 +81,28 @@ if gd.camera_open(0):
         elif category == "Pointing_Up":
             n.motor_move('backward')
 </pre></code>
+>If your hand are being detected very slow consider lowering FPS
+<pre><code>
+from neopia import *
+import time
+
+n = Neosoco()
+gd = GestureDetection()
+
+target_fps = 15
+prev_time = 0
+
+if gd.camera_open(0):
+    while True:
+        current_time = time.time()
+        if (current_time - prev_time) > 1.0/target_fps:
+            gd.start_detection()
+            
+            prev_time = current_time
+</pre></code>
 
 ## QR code detection
+>If your camera is able to find QR code but not decode it, you might want to check if your camera image is flipped
 <pre><code>
 qr = QRDetection()
 if qr.camera_open(1):
