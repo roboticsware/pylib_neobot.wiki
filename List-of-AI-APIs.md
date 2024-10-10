@@ -6,7 +6,8 @@ from neopia import *
 n = Neosoco()
 </code></pre>
 
-## Face detection
+# Face detection
+## Nazorat AI kamerasi
 
 >`camera_open(0)`: Opens the default camera (index 0). It returns True if the camera is successfully opened.
 
@@ -116,9 +117,15 @@ if qr.camera_open(1):
 </pre></code>
 
 
-## Voice TTS / STT
+# Voice TTS / STT
+## Ovoz orqali LEDni boshqarish
+`Voice.tts(param1)`
++ param1: AI dan gapirib berish xohlaydigan gaplar
+
+`Voice.stt(language=param1)`
++ param1: Al tushunib oladigan tilini sozlash: inglizcha uchun "en-US", Ruscha uchun "ru-RU". Hech sozlanmasa, o'zbek tili bo'ladi. 
+> misol
 <pre><code>
-import time
 result = False
 while not result:
     try:    
@@ -128,10 +135,10 @@ while not result:
         print(result)
         if result == "Chiroqni yoq":
             n.led_on()
-            time.sleep(3)
+            wait(3000)
         elif result == "Chiroqni o'chir":
             n.led_off()
-            time.sleep(3)
+            wait(3000)
     except:
         result = False
 </pre></code>
