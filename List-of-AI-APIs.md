@@ -1,3 +1,4 @@
+# Before you start
 ## Create an instance of a Neosoco object 
 
 <pre><code>
@@ -5,13 +6,13 @@ from neopia import *
 
 n = Neosoco()
 </code></pre>
-
-# Face detection
-## Nazorat AI kamerasi
-
+##
 >`camera_open(0)`: Opens the default camera (index 0). It returns True if the camera is successfully opened.
 
 >`start_detection()`: Continuously checks for faces and returns the number of faces detected.
+# Face detection
+## Nazorat AI kamerasi
+
 <pre><code>
 fd = FaceDetection()
 if fd.camera_open(0):
