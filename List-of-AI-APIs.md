@@ -1,4 +1,3 @@
-# Before you start
 ## Create an instance of a Neosoco object 
 
 <pre><code>
@@ -6,13 +5,16 @@ from neopia import *
 
 n = Neosoco()
 </code></pre>
-##
->`camera_open(0)`: Opens the default camera (index 0). It returns True if the camera is successfully opened.
+## Basic functions
+`camera_open(param1)`
++ param1 - komputerga ulangan kemeraning raqami. 1-ta kamera bor paytda qiymat '0', 2-ta bor bo'lsa '0' yoki '1' ni tanlash kerak.
 
->`start_detection()`: Continuously checks for faces and returns the number of faces detected.
-# Face detection
-## Nazorat AI kamerasi
-
+`start_detection()`
++ Continuously checks for faces and returns the number of faces detected.
+## Face detection
+`FaceDetection()`
++ Yuz tanish bo'yicha hamma funksiyalarga ega python obyektini yaratish
+> Misol: Nazorat AI kamerasi
 <pre><code>
 fd = FaceDetection()
 if fd.camera_open(0):
@@ -25,6 +27,11 @@ if fd.camera_open(0):
 </pre></code>
 
 ## Face mesh detection
+`FaceMeshDetection()`
++ Yuz tanish bo' yicha hamma funksiyalarga ega python obyektini yaratish
+`start_detection(target_fps=param1)`
++ param1 - komputer protsessor kuchiga qarab kamera orqali ma'lumotlarni o'qish tezligini sozlaydi. Parametr kiritilmasa, 30FPS bo'ladi
+> Misol: Nazorat AI camerasi 2
 <pre><code>
 fd = FaceMeshDetection()
 if fd.camera_open(0):
@@ -46,6 +53,11 @@ if pd.camera_open(0):
 </pre></code>
 
 ## Object detection
+`ObjectDetection()`
++ Buyumlarni tanish bo' yicha hamma funksiyalarga ega python obyektini yaratish
+`start_detection (target_fps=param1)`
++ param1 - komputer protsessor kuchiga garab kamera orgali ma'lumotlarni o'qish tezligini sozlaydi. Parametr kiritilmasa, 30 FPS bo'ladi.
+> Misol
 <pre><code>
 od = ObjectDetection()
 if od.camera_open(0):
@@ -118,14 +130,13 @@ if qr.camera_open(1):
 </pre></code>
 
 
-# Voice TTS / STT
-## Ovoz orqali LEDni boshqarish
+## Voice TTS / STT
 `Voice.tts(param1)`
 + param1: AI dan gapirib berish xohlaydigan gaplar
 
 `Voice.stt(language=param1)`
 + param1: Al tushunib oladigan tilini sozlash: inglizcha uchun "en-US", Ruscha uchun "ru-RU". Hech sozlanmasa, o'zbek tili bo'ladi. 
-> misol
+> Misol: Ovoz orqali LEDni boshqarish
 <pre><code>
 result = False
 while not result:
