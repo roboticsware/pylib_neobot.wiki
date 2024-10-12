@@ -29,8 +29,6 @@ if fd.camera_open(0):
 ## Face mesh detection
 `FaceMeshDetection()`
 + Yuz tanish bo' yicha hamma funksiyalarga ega python obyektini yaratish
-`start_detection(target_fps=param1)`
-+ param1 - komputer protsessor kuchiga qarab kamera orqali ma'lumotlarni o'qish tezligini sozlaydi. Parametr kiritilmasa, 30FPS bo'ladi
 > Misol: Nazorat AI camerasi 2
 <pre><code>
 fd = FaceMeshDetection()
@@ -56,26 +54,21 @@ if pd.camera_open(0):
 `ObjectDetection()`
 + Buyumlarni tanish bo' yicha hamma funksiyalarga ega python obyektini yaratish
 `start_detection (target_fps=param1)`
-+ param1 - komputer protsessor kuchiga garab kamera orgali ma'lumotlarni o'qish tezligini sozlaydi. Parametr kiritilmasa, 30 FPS bo'ladi.
-> Misol
++ param1 - komputer protsessor kuchiga qarab kamera orgali ma'lumotlarni o'qish tezligini sozlaydi. Parametr kiritilmasa, 30 FPS bo'ladi
+> Misol: Obyekt topish AI
 <pre><code>
 od = ObjectDetection()
 if od.camera_open(0):
     while True:
-        obj = od.start_detection()
-        print(obj)
-
-
-import sys, keyboard
-def on_press(key): 
-    if key == Keyboard.ESC:
-    #   sys.exit()
-        return False
-    
-def on_space():
-    print("pressed")
-    sys.exit()
-keyboard.add_hotkey('space', on_space)
+        result = od.start detection()
+        if result:
+            obj_names, obj_coords = result
+            if 'sports ball' in obj_names:
+                n.led_on('out1', '100') n.motor_rotate('both', 'forward', '10*)
+                wait(1000)
+                n.led_off ('out1')
+            else:
+                n.motor_rotate('both', 'left', '10')
 </pre></code>
 
 ## Gesture detection
@@ -94,25 +87,6 @@ if gd.camera_open(0):
             n.motor_move('left')
         elif category == "Pointing_Up":
             n.motor_move('backward')
-</pre></code>
->If your hand are being detected very slow consider lowering FPS
-<pre><code>
-from neopia import *
-import time
-
-n = Neosoco()
-gd = GestureDetection()
-
-target_fps = 15
-prev_time = 0
-
-if gd.camera_open(0):
-    while True:
-        current_time = time.time()
-        if (current_time - prev_time) > 1.0/target_fps:
-            gd.start_detection()
-            
-            prev_time = current_time
 </pre></code>
 
 ## QR code detection
