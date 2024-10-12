@@ -4,10 +4,10 @@
 <pre><code>
 from neopia import *
 
-n =  Neosoco()
+n = Neosoco()
 </code></pre>
 
-##  Get a value from input port 
+## Get a value from input port 
 `get_value('in1')`
 
 + param1 - port: 'in1' ~ 'in3', 'remo', 'bat'
@@ -22,7 +22,7 @@ while True:
     n.led_off('out1')
 </code></pre>
 
-##  Set a value to output port 
+## Set a value to output port 
 `set_value('out1', 255)`
 
 + param1 - port: 'out1' ~ 'out3', 'all'
@@ -206,11 +206,12 @@ wait(500)
 
 > example
 <pre><code>
-# Move forth and back with speed 30% during 1s and stop
-n.motor_rotate('both', 'forward', '30')
-wait(500)
-n.motor_rotate('both', 'backward', '30')
-wait(500)
+# Move if pressed 'w' and stop if 's'
+def on_press(key): 
+  if Keyboard.key_to_str(key) == 'w':
+    n.motor_move('forward')  
+  elif Keyboard.key_to_str(key) == 's':
+    n.motor_stop('both')
 </code></pre>
 
 # Buzzer
